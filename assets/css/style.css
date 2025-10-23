@@ -1,0 +1,352 @@
+@import url('https://fonts.googleapis.com/css2?family=Exo:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap');
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+/* @font-face {
+  font-family: OpenSans-Light;
+  src: url('../fonts/OpenSans-Light.ttf');
+}
+
+@font-face {
+  font-family: Molot;
+  src: url('../fonts/Molot.otf');
+}
+
+@font-face {
+  font-family: Sweety-Rasty;
+  src: url('../fonts/Sweety-Rasty.otf');
+} */
+
+:root{
+  --primary-color: #223a66;
+}
+ul{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+a{
+  text-decoration: none;
+  color: #333;
+  font-family: "Exo", sans-serif;
+}
+
+/* h1{
+  font: italic small-caps 300 40px/48px OpenSans-Light, sans-serif;
+} */
+/* font: font-style text-transform font-weight/line-height font-family; */
+
+/* $heading_font_64_300: normal normal 300 4rem/4.375rem Fira Sans Condensed, sans-serif; */
+
+h1, h2, h3, h4, h5, h6{
+    font-family: "Exo", sans-serif;
+}
+
+.pt-80{
+  padding-top: 80px;
+}
+.pb-80{
+  padding-bottom: 80px;
+}
+
+body{
+    font-family: "Roboto", sans-serif;
+    font-size: 16px;
+    line-height: 30px;
+}
+p{    
+    color: #6f8ba4;
+    font-family: 'Exo';
+}
+.header-top-area{
+    background-color: var(--primary-color);
+}
+
+
+.header-top-area li {
+    font-size: 14px;
+  }
+  .header-top-area p {
+    font-size: 16px;
+  }
+  .header-top-area p span {
+    font-size: 20px;
+  }
+
+  
+.navbar-nav li ul {
+    position: absolute;
+    left: 0;
+    width: 190px;
+    background-color: white;
+    border-top: 5px solid #e12454;
+    opacity: 0;
+    visibility: hidden;
+    transition: .3s;
+    top: 130%;
+  }
+  .navbar-nav li ul li {
+    border-bottom: 1px solid #ddd;
+  }
+  .navbar-nav li ul li a {
+    padding: 10px 15px;
+    display: block;
+    font-weight: 500;
+    font-size: 16px;
+  }
+  .navbar-nav li ul li:last-child {
+    border-bottom: 0;
+  }
+  .navbar-nav li:hover ul{
+    opacity: 1;
+    visibility: visible;
+    top: 100%;
+  } 
+  
+.has-menu:after {
+    content: "\f107";
+    font-family: 'Font Awesome 5 FREE';
+    font-weight: 900;
+    position: absolute;
+    right: -10px;
+    top: 9px;
+    font-size: 12px;
+  }
+  .has-menu {
+    margin-right: 20px;
+  }
+  
+.banner-area {
+    background-size: cover;
+    background-position: center;
+    padding: 190px 0;
+  }
+  .banner span {
+    display: block;
+    font-size: 16px;
+    text-transform: capitalize;
+    position: relative;
+  }
+  .banner span:before {
+    position: absolute;
+    content: "";
+    width: 40px;
+    height: 3px;
+    background-color: #e12454;
+    top: -5px;
+  }
+  .banner h1 {
+    color: #223a66;
+    font-weight: 800;
+    text-transform: capitalize;
+    font-size: 60px;
+    margin: 20px 0;
+  }
+  .banner p {
+    font-size: 16px;
+  }
+  .btn-bg {
+    color: #fff;
+    background-color: #e12454;
+    display: inline-block;
+    border-radius: 30px;
+    padding: 10px 50px 10px 60px;
+    text-transform: capitalize;
+    font-weight: 500;
+  }
+  .btn-bg i {
+    margin-left: 26px;
+    font-size: 12px;
+  }
+
+  
+.single-feature {
+    padding: 40px 30px;
+    box-shadow: 0px 0px 30px 0px rgba(0, 42, 106, 0.1);
+    border-radius: 15px;
+    background-color: #fff;
+  }
+  .features-area {
+    margin-top: -50px;
+  }
+  .single-feature i {
+    font-size: 40px;
+  }
+  .single-feature span {
+    display: block;
+    margin-top: 20px;
+    margin-bottom: 5px;
+  }
+  .single-feature h4 {
+    font-size: 30px;
+    margin-bottom: 20px;
+  }
+  .single-feature .btn-bg i {
+    font-size: 15px;
+  }
+  
+.single-feature {
+    padding: 40px 30px;
+    box-shadow: 0px 0px 30px 0px rgba(0, 42, 106, 0.1);
+    border-radius: 15px;
+    background-color: #fff;
+  }
+  .features-area {
+    margin-top: -50px;
+  }
+  .single-feature i {
+    font-size: 40px;
+  }
+  .single-feature span {
+    display: block;
+    margin-top: 20px;
+    margin-bottom: 5px;
+  }
+  .single-feature h4 {
+    font-size: 30px;
+    margin-bottom: 20px;
+  }
+  .single-feature .btn-bg i {
+    font-size: 15px;
+  }
+  .single-feature ul li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 5px;
+    margin-bottom: 5px;
+  }
+  .single-feature ul li span {
+    margin: 0;
+  }
+  .single-feature ul li:last-child {
+    border-bottom: 0;
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+
+  
+.services-area {
+  padding: 80px 0;
+  background-color: #f4f9fc;
+}
+.section-title {
+  margin-bottom: 60px;
+}
+.section-title h4 {
+  font-size: 40px;
+  color: #223a66;
+  margin-bottom: 30px;
+  padding-bottom: 30px;
+}
+.section-title h4:before {
+  content: "";
+  position: absolute;
+  width: 40px;
+  height: 4px;
+  background-color: #223a66;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: 0;
+}
+.section-title p {
+  max-width: 700px;
+}
+.single-service {
+  padding: 30px;
+  margin-bottom: 30px;
+}
+.single-service h4 {
+  color: #e12454;
+  font-size: 26px;
+}
+.single-service h4 i {
+  font-size: 40px;
+  margin-right: 15px;
+}
+
+.reviews-area {
+  background-color: #f4f9fc;
+  padding: 80px 0;
+}
+.single-review {
+  background-color: #fff;
+  padding: 30px;
+  position: relative;
+  z-index: -1;
+}
+.single-review img {
+  max-width: 80px;
+  border-radius: 50%;
+  border: 1px solid #ddd;
+  margin-right: 20px;
+}
+.review-author-info {
+  display: flex;
+  align-items: center;
+}
+.single-review i {
+  position: absolute;
+  right: 0;
+  bottom: -30px;
+  color: red;
+  font-size: 60px;
+  z-index: 9;
+}
+.reviews-area .owl-carousel .owl-dots{
+  text-align: center;
+  margin-top: 20px;
+}
+.reviews-area .owl-carousel .owl-dots button {
+	background-color: red;
+	width: 20px;
+	height: 20px;
+	margin: 0 10px;
+	border-radius: 50%;
+}
+.reviews-area .owl-carousel .owl-dots button.active{
+  background-color: #333;
+}
+
+
+.counter-bg {
+  background-size: cover;
+  background-position: top center;
+  z-index: 2;
+  color: #fff;
+}
+.counter-bg:before {
+  position: absolute;
+  content: "";
+  width: 100%;
+  height: 100%;
+  background-color: #333;
+  opacity: .9;
+  z-index: -1;
+  top: 0;
+  left: 0;
+}
+.single-counter h4 span {
+  font-size: 60px;
+  font-weight: 700;
+}
+.single-counter h4 {
+  font-size: 15px;
+  margin-left: 15px;
+}
+.single-counter p {
+  color: #fff;
+  font-size: 20px;
+  font-weight: 500;
+}
+
+#scrollTopBtn {
+  display: none; 
+  position: fixed; 
+  bottom: 20px; 
+  right: 20px;
+}
